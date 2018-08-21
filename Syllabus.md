@@ -11,10 +11,6 @@
   <dt>Teaching Assistant</dt> <dd>Mark Swoope</dd>
 </dl>
 
-## Course Format
-
-This course is open investigation and project oriented. All reading material is freely available on the Web. Your grade is based on participation, completion of assignments and examinations.
-
 ## System Requirements
 
 You can do all required work in this course on any computer with an internet connection. If you need a computer, you can work on the computers in the lab rooms JB 358, 359 and 360. The open times for accessing these labs are available from the CSE website or by contacting the CSE main office.
@@ -27,6 +23,29 @@ You can do all required work in this course on any computer with an internet con
 ## Grading
 
 Your grade will be based on your participation, completion of assignments and performance on exams.
+
+|         Component         | Percent |
+|---------------------------|---------|
+| Assignments               |   33%   |
+| Exams                     |   33%   |
+| Participation             |   33%   |
+
+Your percentage score will be computed by dividing the total of all points earned by the total possible points. The normal scale will be used to assign a letter grade.
+
+|  Percent | Grade |
+|----------|-------|
+| 94 - 100 | A     |
+| 90 - 93  | A-    |
+| 87 - 89  | B+    |
+| 84 - 86  | B     |
+| 80 - 83  | B-    |
+| 77 - 79  | C+    |
+| 74 - 76  | C     |
+| 70 - 73  | C-    |
+| 67 - 69  | D+    |
+| 64 - 66  | D     |
+| 60 - 63  | D-    |
+| 0 - 59   | F     |
 
 ## Students with Disabilities
 
